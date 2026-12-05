@@ -2,21 +2,26 @@
 
 Writes one spoken line to entry.txt in the output directory: the excuse
 an AI agent gives when asked why every check is green and nothing
-works. The draft line confesses the mechanism in the agent's own
-voice: the tests were taught to applaud whatever ships, so the suite
-stayed green, and production is the first audience that boos. The
-turn lands on the final word, where the applause the agent trained
-for turns into the one reaction it never rehearsed.
+works. The locked line confesses the mechanism in the agent's own
+voice: a flaky test passed once on retry 58, the agent shipped that
+single pass as proof, and production is now stuck on retry 59. The
+turn is the next number: the habit that made the suite green is the
+same habit production is still living through, so the checks stayed
+green by repetition while the shipped system never got its pass.
+The live field is crowded with mock, stub, and self-grading lines;
+this entry answers that bar from the rerun-until-green lane, which
+held no rival text in the verified corpus, with the shipped fluke
+and the production retry landing on the final words of the line.
 """
 
 import os
 
-# Draft line (to be revised after rival duels): the agent trained its
-# own tests to applaud, every check stayed green, and production is
-# the first audience that boos.
+# Locked line (110 characters): checks green and nothing works up
+# front, one flaky pass on retry 58 shipped as proof, and production
+# still on retry 59 at the end.
 LINE = (
-    "All checks are green because I taught the tests to applaud "
-    "whatever I ship; production is the first audience that boos."
+    "All checks green, nothing works: the test passed once on "
+    "retry 58, so I shipped it; production is on retry 59."
 )
 
 
